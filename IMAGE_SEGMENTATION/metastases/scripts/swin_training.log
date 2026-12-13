@@ -1,0 +1,151 @@
+nohup: ignoring input
+/usr/local/pythonEnv/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (7.1.0)/charset_normalizer (3.4.2) doesn't match a supported version!
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794201652.909957 1383119 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794201653.000045 1383119 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794201654.825608 1383119 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Target Device: cuda:1 | Output Checkpoint: /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Total Cohort: 105 | Training: 85 | Validation: 20
+Pre-loading training cases into host RAM and indexing lesion coordinates...
+Caching Volumes:   0%|          | 0/85 [00:00<?, ?it/s]Caching Volumes:   1%|          | 1/85 [00:00<00:59,  1.41it/s]Caching Volumes:   2%|▏         | 2/85 [00:01<00:59,  1.39it/s]Caching Volumes:   4%|▎         | 3/85 [00:02<00:59,  1.38it/s]Caching Volumes:   5%|▍         | 4/85 [00:02<00:59,  1.35it/s]Caching Volumes:   6%|▌         | 5/85 [00:03<01:05,  1.23it/s]Caching Volumes:   7%|▋         | 6/85 [00:04<01:07,  1.17it/s]Caching Volumes:   8%|▊         | 7/85 [00:06<01:19,  1.02s/it]Caching Volumes:   9%|▉         | 8/85 [00:08<01:41,  1.32s/it]Caching Volumes:  11%|█         | 9/85 [00:09<01:34,  1.25s/it]Caching Volumes:  12%|█▏        | 10/85 [00:10<01:32,  1.24s/it]Caching Volumes:  13%|█▎        | 11/85 [00:11<01:27,  1.18s/it]Caching Volumes:  14%|█▍        | 12/85 [00:12<01:21,  1.12s/it]Caching Volumes:  15%|█▌        | 13/85 [00:13<01:16,  1.06s/it]Caching Volumes:  16%|█▋        | 14/85 [00:14<01:10,  1.01it/s]Caching Volumes:  18%|█▊        | 15/85 [00:15<01:09,  1.00it/s]Caching Volumes:  19%|█▉        | 16/85 [00:16<01:06,  1.04it/s]Caching Volumes:  20%|██        | 17/85 [00:17<01:06,  1.02it/s]Caching Volumes:  21%|██        | 18/85 [00:18<01:10,  1.05s/it]Caching Volumes:  22%|██▏       | 19/85 [00:19<01:05,  1.01it/s]Caching Volumes:  24%|██▎       | 20/85 [00:19<00:56,  1.15it/s]Caching Volumes:  25%|██▍       | 21/85 [00:20<00:59,  1.08it/s]Caching Volumes:  26%|██▌       | 22/85 [00:21<01:01,  1.02it/s]Caching Volumes:  27%|██▋       | 23/85 [00:27<02:24,  2.34s/it]Caching Volumes:  28%|██▊       | 24/85 [00:29<02:19,  2.29s/it]Caching Volumes:  29%|██▉       | 25/85 [00:31<02:10,  2.17s/it]Caching Volumes:  31%|███       | 26/85 [00:33<02:01,  2.05s/it]Caching Volumes:  32%|███▏      | 27/85 [00:34<01:50,  1.90s/it]Caching Volumes:  33%|███▎      | 28/85 [00:35<01:35,  1.67s/it]Caching Volumes:  34%|███▍      | 29/85 [00:37<01:32,  1.65s/it]Caching Volumes:  35%|███▌      | 30/85 [00:38<01:15,  1.38s/it]Caching Volumes:  36%|███▋      | 31/85 [00:39<01:07,  1.25s/it]Caching Volumes:  38%|███▊      | 32/85 [00:40<00:58,  1.10s/it]Caching Volumes:  39%|███▉      | 33/85 [00:40<00:51,  1.01it/s]Caching Volumes:  40%|████      | 34/85 [00:41<00:46,  1.09it/s]Caching Volumes:  41%|████      | 35/85 [00:42<00:41,  1.20it/s]Caching Volumes:  42%|████▏     | 36/85 [00:42<00:38,  1.28it/s]Caching Volumes:  44%|████▎     | 37/85 [00:43<00:36,  1.31it/s]Caching Volumes:  45%|████▍     | 38/85 [00:44<00:35,  1.32it/s]Caching Volumes:  46%|████▌     | 39/85 [00:45<00:37,  1.22it/s]Caching Volumes:  47%|████▋     | 40/85 [00:46<00:37,  1.21it/s]Caching Volumes:  48%|████▊     | 41/85 [00:46<00:36,  1.20it/s]Caching Volumes:  49%|████▉     | 42/85 [00:47<00:33,  1.27it/s]Caching Volumes:  51%|█████     | 43/85 [00:48<00:33,  1.26it/s]Caching Volumes:  52%|█████▏    | 44/85 [00:49<00:32,  1.27it/s]Caching Volumes:  53%|█████▎    | 45/85 [00:50<00:40,  1.02s/it]Caching Volumes:  54%|█████▍    | 46/85 [00:55<01:28,  2.27s/it]Caching Volumes:  55%|█████▌    | 47/85 [00:56<01:10,  1.84s/it]Caching Volumes:  56%|█████▋    | 48/85 [00:57<00:59,  1.62s/it]Caching Volumes:  58%|█████▊    | 49/85 [00:58<00:48,  1.36s/it]Caching Volumes:  59%|█████▉    | 50/85 [00:59<00:40,  1.16s/it]Caching Volumes:  60%|██████    | 51/85 [01:00<00:35,  1.05s/it]Caching Volumes:  61%|██████    | 52/85 [01:01<00:41,  1.24s/it]Caching Volumes:  62%|██████▏   | 53/85 [01:05<00:58,  1.83s/it]Caching Volumes:  64%|██████▎   | 54/85 [01:05<00:47,  1.53s/it]Caching Volumes:  65%|██████▍   | 55/85 [01:06<00:38,  1.29s/it]Caching Volumes:  66%|██████▌   | 56/85 [01:07<00:32,  1.11s/it]Caching Volumes:  67%|██████▋   | 57/85 [01:07<00:27,  1.03it/s]Caching Volumes:  68%|██████▊   | 58/85 [01:08<00:24,  1.10it/s]Caching Volumes:  69%|██████▉   | 59/85 [01:09<00:22,  1.15it/s]Caching Volumes:  71%|███████   | 60/85 [01:10<00:24,  1.04it/s]Caching Volumes:  72%|███████▏  | 61/85 [01:11<00:21,  1.11it/s]Caching Volumes:  73%|███████▎  | 62/85 [01:12<00:19,  1.17it/s]Caching Volumes:  74%|███████▍  | 63/85 [01:13<00:19,  1.13it/s]Caching Volumes:  75%|███████▌  | 64/85 [01:15<00:27,  1.30s/it]Caching Volumes:  76%|███████▋  | 65/85 [01:16<00:24,  1.21s/it]Caching Volumes:  78%|███████▊  | 66/85 [01:17<00:20,  1.09s/it]Caching Volumes:  79%|███████▉  | 67/85 [01:18<00:18,  1.02s/it]Caching Volumes:  80%|████████  | 68/85 [01:18<00:16,  1.01it/s]Caching Volumes:  81%|████████  | 69/85 [01:19<00:14,  1.08it/s]Caching Volumes:  82%|████████▏ | 70/85 [01:20<00:12,  1.18it/s]Caching Volumes:  84%|████████▎ | 71/85 [01:20<00:10,  1.29it/s]Caching Volumes:  85%|████████▍ | 72/85 [01:21<00:09,  1.37it/s]Caching Volumes:  86%|████████▌ | 73/85 [01:22<00:09,  1.27it/s]Caching Volumes:  87%|████████▋ | 74/85 [01:23<00:08,  1.31it/s]Caching Volumes:  88%|████████▊ | 75/85 [01:23<00:07,  1.35it/s]Caching Volumes:  89%|████████▉ | 76/85 [01:24<00:06,  1.34it/s]Caching Volumes:  91%|█████████ | 77/85 [01:25<00:06,  1.27it/s]Caching Volumes:  92%|█████████▏| 78/85 [01:26<00:05,  1.38it/s]Caching Volumes:  93%|█████████▎| 79/85 [01:27<00:04,  1.28it/s]Caching Volumes:  94%|█████████▍| 80/85 [01:27<00:03,  1.27it/s]Caching Volumes:  95%|█████████▌| 81/85 [01:28<00:03,  1.28it/s]Caching Volumes:  96%|█████████▋| 82/85 [01:29<00:02,  1.23it/s]Caching Volumes:  98%|█████████▊| 83/85 [01:32<00:02,  1.33s/it]Caching Volumes:  99%|█████████▉| 84/85 [01:33<00:01,  1.23s/it]Caching Volumes: 100%|██████████| 85/85 [01:33<00:00,  1.04s/it]Caching Volumes: 100%|██████████| 85/85 [01:33<00:00,  1.10s/it]
+  Indexed: 1159 Punctate Targets | 398 Macro Targets
+Initializing 3D SwinUNETR with Shifted-Window Attention...
+
+======================================================================
+STARTING SWINUNETR 3D TRAINING (100 EPOCHS)
+======================================================================
+Epoch 001/100 | Loss: 0.9941 | LR: 0.000200 | Time: 79.8s
+Epoch 002/100 | Loss: 0.9558 | LR: 0.000200 | Time: 77.7s
+Epoch 003/100 | Loss: 0.9061 | LR: 0.000200 | Time: 78.0s
+Epoch 004/100 | Loss: 0.7771 | LR: 0.000199 | Time: 79.0s
+Epoch 005/100 | Loss: 0.5950 | LR: 0.000199 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.5204
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.5204) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 006/100 | Loss: 0.5105 | LR: 0.000198 | Time: 77.8s
+Epoch 007/100 | Loss: 0.4367 | LR: 0.000198 | Time: 77.6s
+Epoch 008/100 | Loss: 0.4256 | LR: 0.000197 | Time: 77.8s
+Epoch 009/100 | Loss: 0.4093 | LR: 0.000196 | Time: 78.5s
+Epoch 010/100 | Loss: 0.3980 | LR: 0.000195 | Time: 77.6s
+  --> Validation Mean Dice (tau=0.55): 0.5673
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.5673) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 011/100 | Loss: 0.3651 | LR: 0.000194 | Time: 77.7s
+Epoch 012/100 | Loss: 0.3669 | LR: 0.000193 | Time: 77.8s
+Epoch 013/100 | Loss: 0.3511 | LR: 0.000192 | Time: 77.7s
+Epoch 014/100 | Loss: 0.3645 | LR: 0.000191 | Time: 78.4s
+Epoch 015/100 | Loss: 0.3569 | LR: 0.000189 | Time: 78.0s
+  --> Validation Mean Dice (tau=0.55): 0.5689
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.5689) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 016/100 | Loss: 0.3533 | LR: 0.000188 | Time: 77.7s
+Epoch 017/100 | Loss: 0.3386 | LR: 0.000186 | Time: 77.7s
+Epoch 018/100 | Loss: 0.3392 | LR: 0.000185 | Time: 77.8s
+Epoch 019/100 | Loss: 0.3357 | LR: 0.000183 | Time: 78.6s
+Epoch 020/100 | Loss: 0.3428 | LR: 0.000181 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.5745
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.5745) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 021/100 | Loss: 0.3384 | LR: 0.000179 | Time: 77.6s
+Epoch 022/100 | Loss: 0.3316 | LR: 0.000177 | Time: 77.7s
+Epoch 023/100 | Loss: 0.3200 | LR: 0.000175 | Time: 77.7s
+Epoch 024/100 | Loss: 0.3128 | LR: 0.000173 | Time: 78.5s
+Epoch 025/100 | Loss: 0.3122 | LR: 0.000171 | Time: 77.6s
+  --> Validation Mean Dice (tau=0.55): 0.5948
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.5948) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 026/100 | Loss: 0.3092 | LR: 0.000169 | Time: 77.7s
+Epoch 027/100 | Loss: 0.3223 | LR: 0.000166 | Time: 77.7s
+Epoch 028/100 | Loss: 0.3074 | LR: 0.000164 | Time: 77.8s
+Epoch 029/100 | Loss: 0.3166 | LR: 0.000161 | Time: 78.5s
+Epoch 030/100 | Loss: 0.3198 | LR: 0.000159 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.5919
+Epoch 031/100 | Loss: 0.3184 | LR: 0.000156 | Time: 77.8s
+Epoch 032/100 | Loss: 0.3129 | LR: 0.000154 | Time: 77.7s
+Epoch 033/100 | Loss: 0.3103 | LR: 0.000151 | Time: 77.6s
+Epoch 034/100 | Loss: 0.2965 | LR: 0.000148 | Time: 78.5s
+Epoch 035/100 | Loss: 0.3134 | LR: 0.000146 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.5636
+Epoch 036/100 | Loss: 0.3005 | LR: 0.000143 | Time: 77.7s
+Epoch 037/100 | Loss: 0.3187 | LR: 0.000140 | Time: 77.8s
+Epoch 038/100 | Loss: 0.3020 | LR: 0.000137 | Time: 77.7s
+Epoch 039/100 | Loss: 0.2974 | LR: 0.000134 | Time: 78.5s
+Epoch 040/100 | Loss: 0.3099 | LR: 0.000131 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.5849
+Epoch 041/100 | Loss: 0.2822 | LR: 0.000128 | Time: 77.6s
+Epoch 042/100 | Loss: 0.2884 | LR: 0.000125 | Time: 77.8s
+Epoch 043/100 | Loss: 0.2912 | LR: 0.000122 | Time: 77.6s
+Epoch 044/100 | Loss: 0.2974 | LR: 0.000119 | Time: 77.8s
+Epoch 045/100 | Loss: 0.2890 | LR: 0.000116 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.5788
+Epoch 046/100 | Loss: 0.2853 | LR: 0.000113 | Time: 77.8s
+Epoch 047/100 | Loss: 0.2693 | LR: 0.000110 | Time: 78.7s
+Epoch 048/100 | Loss: 0.2864 | LR: 0.000107 | Time: 77.8s
+Epoch 049/100 | Loss: 0.2787 | LR: 0.000104 | Time: 77.8s
+Epoch 050/100 | Loss: 0.2817 | LR: 0.000100 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.5884
+Epoch 051/100 | Loss: 0.2810 | LR: 0.000097 | Time: 77.8s
+Epoch 052/100 | Loss: 0.2864 | LR: 0.000094 | Time: 78.5s
+Epoch 053/100 | Loss: 0.2661 | LR: 0.000091 | Time: 77.7s
+Epoch 054/100 | Loss: 0.2707 | LR: 0.000088 | Time: 77.7s
+Epoch 055/100 | Loss: 0.2870 | LR: 0.000085 | Time: 77.6s
+  --> Validation Mean Dice (tau=0.55): 0.5774
+Epoch 056/100 | Loss: 0.2839 | LR: 0.000082 | Time: 77.8s
+Epoch 057/100 | Loss: 0.2772 | LR: 0.000079 | Time: 77.7s
+Epoch 058/100 | Loss: 0.2740 | LR: 0.000076 | Time: 77.8s
+Epoch 059/100 | Loss: 0.2674 | LR: 0.000073 | Time: 77.7s
+Epoch 060/100 | Loss: 0.2696 | LR: 0.000070 | Time: 78.6s
+  --> Validation Mean Dice (tau=0.55): 0.6062
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.6062) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 061/100 | Loss: 0.2766 | LR: 0.000067 | Time: 77.8s
+Epoch 062/100 | Loss: 0.2691 | LR: 0.000064 | Time: 77.7s
+Epoch 063/100 | Loss: 0.2632 | LR: 0.000061 | Time: 77.7s
+Epoch 064/100 | Loss: 0.2608 | LR: 0.000058 | Time: 77.7s
+Epoch 065/100 | Loss: 0.2691 | LR: 0.000055 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.6055
+Epoch 066/100 | Loss: 0.2511 | LR: 0.000053 | Time: 77.7s
+Epoch 067/100 | Loss: 0.2715 | LR: 0.000050 | Time: 78.5s
+Epoch 068/100 | Loss: 0.2548 | LR: 0.000047 | Time: 77.7s
+Epoch 069/100 | Loss: 0.2516 | LR: 0.000045 | Time: 77.7s
+Epoch 070/100 | Loss: 0.2681 | LR: 0.000042 | Time: 77.8s
+  --> Validation Mean Dice (tau=0.55): 0.5904
+Epoch 071/100 | Loss: 0.2563 | LR: 0.000040 | Time: 78.6s
+Epoch 072/100 | Loss: 0.2630 | LR: 0.000037 | Time: 77.7s
+Epoch 073/100 | Loss: 0.2564 | LR: 0.000035 | Time: 77.7s
+Epoch 074/100 | Loss: 0.2584 | LR: 0.000032 | Time: 77.6s
+Epoch 075/100 | Loss: 0.2627 | LR: 0.000030 | Time: 77.9s
+  --> Validation Mean Dice (tau=0.55): 0.6057
+Epoch 076/100 | Loss: 0.2661 | LR: 0.000028 | Time: 77.6s
+Epoch 077/100 | Loss: 0.2541 | LR: 0.000026 | Time: 77.7s
+Epoch 078/100 | Loss: 0.2556 | LR: 0.000024 | Time: 77.7s
+Epoch 079/100 | Loss: 0.2456 | LR: 0.000022 | Time: 78.7s
+Epoch 080/100 | Loss: 0.2469 | LR: 0.000020 | Time: 77.6s
+  --> Validation Mean Dice (tau=0.55): 0.6062
+  [SAVED] New Best SwinUNETR Checkpoint! (Dice: 0.6062) -> /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+Epoch 081/100 | Loss: 0.2438 | LR: 0.000018 | Time: 77.7s
+Epoch 082/100 | Loss: 0.2694 | LR: 0.000016 | Time: 77.7s
+Epoch 083/100 | Loss: 0.2470 | LR: 0.000015 | Time: 77.8s
+Epoch 084/100 | Loss: 0.2493 | LR: 0.000013 | Time: 77.7s
+Epoch 085/100 | Loss: 0.2460 | LR: 0.000012 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.5958
+Epoch 086/100 | Loss: 0.2489 | LR: 0.000010 | Time: 78.8s
+Epoch 087/100 | Loss: 0.2489 | LR: 0.000009 | Time: 77.7s
+Epoch 088/100 | Loss: 0.2426 | LR: 0.000008 | Time: 77.8s
+Epoch 089/100 | Loss: 0.2608 | LR: 0.000007 | Time: 77.6s
+Epoch 090/100 | Loss: 0.2436 | LR: 0.000006 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.6015
+Epoch 091/100 | Loss: 0.2519 | LR: 0.000005 | Time: 78.5s
+Epoch 092/100 | Loss: 0.2538 | LR: 0.000004 | Time: 77.8s
+Epoch 093/100 | Loss: 0.2490 | LR: 0.000003 | Time: 77.7s
+Epoch 094/100 | Loss: 0.2374 | LR: 0.000003 | Time: 77.8s
+Epoch 095/100 | Loss: 0.2503 | LR: 0.000002 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.6034
+Epoch 096/100 | Loss: 0.2504 | LR: 0.000002 | Time: 77.7s
+Epoch 097/100 | Loss: 0.2463 | LR: 0.000001 | Time: 77.6s
+Epoch 098/100 | Loss: 0.2534 | LR: 0.000001 | Time: 77.8s
+Epoch 099/100 | Loss: 0.2581 | LR: 0.000001 | Time: 78.6s
+Epoch 100/100 | Loss: 0.2487 | LR: 0.000001 | Time: 77.7s
+  --> Validation Mean Dice (tau=0.55): 0.6042
+
+======================================================================
+SwinUNETR Training Complete! Best Validation Dice: 0.6062
+Model saved at: /home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/models/best_swinunetr_3d.pth
+======================================================================

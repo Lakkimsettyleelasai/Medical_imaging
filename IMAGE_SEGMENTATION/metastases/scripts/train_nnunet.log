@@ -1,0 +1,170 @@
+nohup: ignoring input
+/usr/local/pythonEnv/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (7.1.0)/charset_normalizer (3.4.2) doesn't match a supported version!
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794142349.582665 3443955 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794142349.658734 3443955 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794142351.301978 3443955 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Partition: 85 Train | 20 Validation on cuda:1
+Pre-indexing punctate coordinates across 85 training scans...
+Indexing finished in 148.8s. Cached 945 punctate and 378 macro lesion centers. All batches will now execute at pure RAM speed.
+
+Starting SOTA nnU-Net Punctate Retraining for 150 epochs...
+---------------------------------------------------------------------------
+Epoch [001/150] | Time: 81.9s | Train Loss: 1.7683
+Epoch [002/150] | Time: 81.9s | Train Loss: 1.2688 | Val Dice (tau=0.35): 0.3073 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [003/150] | Time: 92.3s | Train Loss: 0.8439
+Epoch [004/150] | Time: 85.7s | Train Loss: 0.6361 | Val Dice (tau=0.35): 0.4736 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [005/150] | Time: 80.5s | Train Loss: 0.5008
+Epoch [006/150] | Time: 78.4s | Train Loss: 0.5023 | Val Dice (tau=0.35): 0.5740 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [007/150] | Time: 81.7s | Train Loss: 0.4288
+Epoch [008/150] | Time: 80.9s | Train Loss: 0.3623 | Val Dice (tau=0.35): 0.4246 
+Epoch [009/150] | Time: 78.2s | Train Loss: 0.3468
+Epoch [010/150] | Time: 84.5s | Train Loss: 0.3334 | Val Dice (tau=0.35): 0.5941 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [011/150] | Time: 93.3s | Train Loss: 0.3173
+Epoch [012/150] | Time: 82.5s | Train Loss: 0.3085 | Val Dice (tau=0.35): 0.5753 
+Epoch [013/150] | Time: 82.5s | Train Loss: 0.2999
+Epoch [014/150] | Time: 82.0s | Train Loss: 0.2803 | Val Dice (tau=0.35): 0.6510 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [015/150] | Time: 83.7s | Train Loss: 0.2865
+Epoch [016/150] | Time: 98.7s | Train Loss: 0.2753 | Val Dice (tau=0.35): 0.6249 
+Epoch [017/150] | Time: 79.2s | Train Loss: 0.2754
+Epoch [018/150] | Time: 101.8s | Train Loss: 0.2681 | Val Dice (tau=0.35): 0.6029 
+Epoch [019/150] | Time: 82.8s | Train Loss: 0.2472
+Epoch [020/150] | Time: 80.0s | Train Loss: 0.2523 | Val Dice (tau=0.35): 0.6471 
+Epoch [021/150] | Time: 78.8s | Train Loss: 0.2373
+Epoch [022/150] | Time: 79.8s | Train Loss: 0.2430 | Val Dice (tau=0.35): 0.6230 
+Epoch [023/150] | Time: 103.8s | Train Loss: 0.2272
+Epoch [024/150] | Time: 83.9s | Train Loss: 0.2351 | Val Dice (tau=0.35): 0.6761 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [025/150] | Time: 79.4s | Train Loss: 0.2199
+Epoch [026/150] | Time: 81.3s | Train Loss: 0.2277 | Val Dice (tau=0.35): 0.6766 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [027/150] | Time: 82.4s | Train Loss: 0.2292
+Epoch [028/150] | Time: 82.4s | Train Loss: 0.2141 | Val Dice (tau=0.35): 0.6437 
+Epoch [029/150] | Time: 80.9s | Train Loss: 0.2048
+Epoch [030/150] | Time: 76.5s | Train Loss: 0.2191 | Val Dice (tau=0.35): 0.6883 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [031/150] | Time: 81.3s | Train Loss: 0.2141
+Epoch [032/150] | Time: 79.8s | Train Loss: 0.2048 | Val Dice (tau=0.35): 0.6466 
+Epoch [033/150] | Time: 80.9s | Train Loss: 0.2110
+Epoch [034/150] | Time: 80.1s | Train Loss: 0.2019 | Val Dice (tau=0.35): 0.6318 
+Epoch [035/150] | Time: 94.0s | Train Loss: 0.1931
+Epoch [036/150] | Time: 81.2s | Train Loss: 0.1979 | Val Dice (tau=0.35): 0.6712 
+Epoch [037/150] | Time: 88.7s | Train Loss: 0.1876
+Epoch [038/150] | Time: 79.2s | Train Loss: 0.1970 | Val Dice (tau=0.35): 0.6528 
+Epoch [039/150] | Time: 97.7s | Train Loss: 0.1812
+Epoch [040/150] | Time: 76.0s | Train Loss: 0.1949 | Val Dice (tau=0.35): 0.6859 
+Epoch [041/150] | Time: 83.0s | Train Loss: 0.1860
+Epoch [042/150] | Time: 81.4s | Train Loss: 0.1848 | Val Dice (tau=0.35): 0.6744 
+Epoch [043/150] | Time: 80.0s | Train Loss: 0.1765
+Epoch [044/150] | Time: 107.5s | Train Loss: 0.1815 | Val Dice (tau=0.35): 0.6724 
+Epoch [045/150] | Time: 107.0s | Train Loss: 0.1753
+Epoch [046/150] | Time: 83.6s | Train Loss: 0.1851 | Val Dice (tau=0.35): 0.6817 
+Epoch [047/150] | Time: 86.2s | Train Loss: 0.1728
+Epoch [048/150] | Time: 81.8s | Train Loss: 0.1673 | Val Dice (tau=0.35): 0.6834 
+Epoch [049/150] | Time: 81.9s | Train Loss: 0.1693
+Epoch [050/150] | Time: 88.0s | Train Loss: 0.1662 | Val Dice (tau=0.35): 0.6589 
+Epoch [051/150] | Time: 89.5s | Train Loss: 0.1711
+Epoch [052/150] | Time: 84.6s | Train Loss: 0.1660 | Val Dice (tau=0.35): 0.6701 
+Epoch [053/150] | Time: 80.0s | Train Loss: 0.1646
+Epoch [054/150] | Time: 83.1s | Train Loss: 0.1722 | Val Dice (tau=0.35): 0.6817 
+Epoch [055/150] | Time: 82.5s | Train Loss: 0.1628
+Epoch [056/150] | Time: 80.8s | Train Loss: 0.1694 | Val Dice (tau=0.35): 0.6639 
+Epoch [057/150] | Time: 80.8s | Train Loss: 0.1635
+Epoch [058/150] | Time: 87.0s | Train Loss: 0.1601 | Val Dice (tau=0.35): 0.6834 
+Epoch [059/150] | Time: 108.4s | Train Loss: 0.1604
+Epoch [060/150] | Time: 80.8s | Train Loss: 0.1587 | Val Dice (tau=0.35): 0.6820 
+Epoch [061/150] | Time: 86.7s | Train Loss: 0.1566
+Epoch [062/150] | Time: 82.8s | Train Loss: 0.1598 | Val Dice (tau=0.35): 0.6810 
+Epoch [063/150] | Time: 84.2s | Train Loss: 0.1575
+Epoch [064/150] | Time: 82.3s | Train Loss: 0.1588 | Val Dice (tau=0.35): 0.6899 >>> [NEW BEST CHECKPOINT SAVED] <<<
+Epoch [065/150] | Time: 82.8s | Train Loss: 0.1516
+Epoch [066/150] | Time: 90.0s | Train Loss: 0.1610 | Val Dice (tau=0.35): 0.6844 
+Epoch [067/150] | Time: 80.6s | Train Loss: 0.1422
+Epoch [068/150] | Time: 79.7s | Train Loss: 0.1499 | Val Dice (tau=0.35): 0.6851 
+Epoch [069/150] | Time: 84.4s | Train Loss: 0.1458
+Epoch [070/150] | Time: 96.5s | Train Loss: 0.1498 | Val Dice (tau=0.35): 0.6856 
+Epoch [071/150] | Time: 86.5s | Train Loss: 0.1438
+Epoch [072/150] | Time: 85.2s | Train Loss: 0.1456 | Val Dice (tau=0.35): 0.6879 
+Epoch [073/150] | Time: 98.8s | Train Loss: 0.1441
+Epoch [074/150] | Time: 81.6s | Train Loss: 0.1364 | Val Dice (tau=0.35): 0.6891 
+Epoch [075/150] | Time: 106.5s | Train Loss: 0.1389
+Epoch [076/150] | Time: 91.8s | Train Loss: 0.1431 | Val Dice (tau=0.35): 0.6487 
+Epoch [077/150] | Time: 84.9s | Train Loss: 0.1400
+Epoch [078/150] | Time: 82.7s | Train Loss: 0.1365 | Val Dice (tau=0.35): 0.6808 
+Epoch [079/150] | Time: 83.6s | Train Loss: 0.1371
+Epoch [080/150] | Time: 93.7s | Train Loss: 0.1373 | Val Dice (tau=0.35): 0.6805 
+Epoch [081/150] | Time: 84.8s | Train Loss: 0.1272
+Epoch [082/150] | Time: 84.1s | Train Loss: 0.1402 | Val Dice (tau=0.35): 0.6787 
+Epoch [083/150] | Time: 80.7s | Train Loss: 0.1302
+Epoch [084/150] | Time: 81.5s | Train Loss: 0.1310 | Val Dice (tau=0.35): 0.6840 
+Epoch [085/150] | Time: 97.5s | Train Loss: 0.1280
+Epoch [086/150] | Time: 82.3s | Train Loss: 0.1284 | Val Dice (tau=0.35): 0.6781 
+Epoch [087/150] | Time: 80.2s | Train Loss: 0.1326
+Epoch [088/150] | Time: 84.4s | Train Loss: 0.1294 | Val Dice (tau=0.35): 0.6797 
+Epoch [089/150] | Time: 86.3s | Train Loss: 0.1353
+Epoch [090/150] | Time: 106.2s | Train Loss: 0.1269 | Val Dice (tau=0.35): 0.6845 
+Epoch [091/150] | Time: 85.7s | Train Loss: 0.1247
+Epoch [092/150] | Time: 81.5s | Train Loss: 0.1276 | Val Dice (tau=0.35): 0.6726 
+Epoch [093/150] | Time: 77.6s | Train Loss: 0.1190
+Epoch [094/150] | Time: 79.7s | Train Loss: 0.1268 | Val Dice (tau=0.35): 0.6725 
+Epoch [095/150] | Time: 80.8s | Train Loss: 0.1246
+Epoch [096/150] | Time: 83.1s | Train Loss: 0.1192 | Val Dice (tau=0.35): 0.6746 
+Epoch [097/150] | Time: 97.3s | Train Loss: 0.1218
+Epoch [098/150] | Time: 82.4s | Train Loss: 0.1248 | Val Dice (tau=0.35): 0.6820 
+Epoch [099/150] | Time: 79.3s | Train Loss: 0.1213
+Epoch [100/150] | Time: 85.8s | Train Loss: 0.1176 | Val Dice (tau=0.35): 0.6757 
+Epoch [101/150] | Time: 79.7s | Train Loss: 0.1198
+Epoch [102/150] | Time: 84.9s | Train Loss: 0.1165 | Val Dice (tau=0.35): 0.6836 
+Epoch [103/150] | Time: 81.5s | Train Loss: 0.1151
+Epoch [104/150] | Time: 82.3s | Train Loss: 0.1172 | Val Dice (tau=0.35): 0.6809 
+Epoch [105/150] | Time: 78.4s | Train Loss: 0.1174
+Epoch [106/150] | Time: 81.3s | Train Loss: 0.1168 | Val Dice (tau=0.35): 0.6761 
+Epoch [107/150] | Time: 80.8s | Train Loss: 0.1175
+Epoch [108/150] | Time: 78.7s | Train Loss: 0.1173 | Val Dice (tau=0.35): 0.6882 
+Epoch [109/150] | Time: 76.8s | Train Loss: 0.1162
+Epoch [110/150] | Time: 78.2s | Train Loss: 0.1160 | Val Dice (tau=0.35): 0.6844 
+Epoch [111/150] | Time: 79.9s | Train Loss: 0.1153
+Epoch [112/150] | Time: 82.9s | Train Loss: 0.1140 | Val Dice (tau=0.35): 0.6730 
+Epoch [113/150] | Time: 89.0s | Train Loss: 0.1130
+Epoch [114/150] | Time: 79.3s | Train Loss: 0.1116 | Val Dice (tau=0.35): 0.6719 
+Epoch [115/150] | Time: 82.7s | Train Loss: 0.1108
+Epoch [116/150] | Time: 79.2s | Train Loss: 0.1156 | Val Dice (tau=0.35): 0.6826 
+Epoch [117/150] | Time: 80.3s | Train Loss: 0.1116
+Epoch [118/150] | Time: 89.9s | Train Loss: 0.1134 | Val Dice (tau=0.35): 0.6775 
+Epoch [119/150] | Time: 79.0s | Train Loss: 0.1128
+Epoch [120/150] | Time: 82.5s | Train Loss: 0.1141 | Val Dice (tau=0.35): 0.6796 
+Epoch [121/150] | Time: 81.1s | Train Loss: 0.1076
+Epoch [122/150] | Time: 107.8s | Train Loss: 0.1139 | Val Dice (tau=0.35): 0.6798 
+Epoch [123/150] | Time: 80.8s | Train Loss: 0.1136
+Epoch [124/150] | Time: 91.6s | Train Loss: 0.1102 | Val Dice (tau=0.35): 0.6769 
+Epoch [125/150] | Time: 81.9s | Train Loss: 0.1108
+Epoch [126/150] | Time: 79.7s | Train Loss: 0.1144 | Val Dice (tau=0.35): 0.6796 
+Epoch [127/150] | Time: 82.6s | Train Loss: 0.1074
+Epoch [128/150] | Time: 78.2s | Train Loss: 0.1120 | Val Dice (tau=0.35): 0.6832 
+Epoch [129/150] | Time: 82.6s | Train Loss: 0.1069
+Epoch [130/150] | Time: 80.9s | Train Loss: 0.1064 | Val Dice (tau=0.35): 0.6775 
+Epoch [131/150] | Time: 85.2s | Train Loss: 0.1076
+Epoch [132/150] | Time: 108.0s | Train Loss: 0.1074 | Val Dice (tau=0.35): 0.6779 
+Epoch [133/150] | Time: 85.2s | Train Loss: 0.1084
+Epoch [134/150] | Time: 89.5s | Train Loss: 0.1032 | Val Dice (tau=0.35): 0.6779 
+Epoch [135/150] | Time: 79.5s | Train Loss: 0.1056
+Epoch [136/150] | Time: 83.9s | Train Loss: 0.1099 | Val Dice (tau=0.35): 0.6795 
+Epoch [137/150] | Time: 101.9s | Train Loss: 0.1085
+Epoch [138/150] | Time: 82.8s | Train Loss: 0.1122 | Val Dice (tau=0.35): 0.6764 
+Epoch [139/150] | Time: 79.0s | Train Loss: 0.1060
+Epoch [140/150] | Time: 88.8s | Train Loss: 0.1094 | Val Dice (tau=0.35): 0.6780 
+Epoch [141/150] | Time: 83.0s | Train Loss: 0.1025
+Epoch [142/150] | Time: 82.3s | Train Loss: 0.1078 | Val Dice (tau=0.35): 0.6796 
+Epoch [143/150] | Time: 80.0s | Train Loss: 0.1093
+Epoch [144/150] | Time: 80.4s | Train Loss: 0.1126 | Val Dice (tau=0.35): 0.6780 
+Epoch [145/150] | Time: 80.8s | Train Loss: 0.1074
+Epoch [146/150] | Time: 78.6s | Train Loss: 0.1075 | Val Dice (tau=0.35): 0.6794 
+Epoch [147/150] | Time: 82.5s | Train Loss: 0.1060
+Epoch [148/150] | Time: 81.7s | Train Loss: 0.1047 | Val Dice (tau=0.35): 0.6817 
+Epoch [149/150] | Time: 83.0s | Train Loss: 0.1091
+Epoch [150/150] | Time: 102.0s | Train Loss: 0.1063 | Val Dice (tau=0.35): 0.6791 
+
+===========================================================================
+RETRAINING COMPLETE. Peak Validation Dice: 0.6899
+Model saved to: /home/23bq1a4293/Personal/project/seg_data/brain_mets/checkpoints_nnunet_v2/best_nnunet_punctate.pth
+===========================================================================

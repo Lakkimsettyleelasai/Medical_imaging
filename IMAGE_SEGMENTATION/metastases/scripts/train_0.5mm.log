@@ -1,0 +1,125 @@
+nohup: ignoring input
+/usr/local/pythonEnv/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (7.1.0)/charset_normalizer (3.4.2) doesn't match a supported version!
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793979138.447608 3162667 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793979138.526534 3162667 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793979140.183155 3162667 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loaded: 1439 0.5mm Train Patches | 209 0.5mm Validation Patches
+Starting 0.5mm Zoom Refiner Training on cuda (L40S)...
+Epoch [001/100] | Loss: 0.9088
+Epoch [002/100] | Loss: 0.8382 | 0.5mm Zoom Val Dice: 0.2853 (LR: 2.00e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.2853)
+Epoch [003/100] | Loss: 0.7462
+Epoch [004/100] | Loss: 0.6545 | 0.5mm Zoom Val Dice: 0.4585 (LR: 1.99e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.4585)
+Epoch [005/100] | Loss: 0.5806
+Epoch [006/100] | Loss: 0.5384 | 0.5mm Zoom Val Dice: 0.5053 (LR: 1.98e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5053)
+Epoch [007/100] | Loss: 0.5085
+Epoch [008/100] | Loss: 0.4889 | 0.5mm Zoom Val Dice: 0.4992 (LR: 1.97e-04)
+Epoch [009/100] | Loss: 0.4742
+Epoch [010/100] | Loss: 0.4651 | 0.5mm Zoom Val Dice: 0.5172 (LR: 1.95e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5172)
+Epoch [011/100] | Loss: 0.4594
+Epoch [012/100] | Loss: 0.4479 | 0.5mm Zoom Val Dice: 0.5542 (LR: 1.93e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5542)
+Epoch [013/100] | Loss: 0.4447
+Epoch [014/100] | Loss: 0.4400 | 0.5mm Zoom Val Dice: 0.5490 (LR: 1.91e-04)
+Epoch [015/100] | Loss: 0.4378
+Epoch [016/100] | Loss: 0.4335 | 0.5mm Zoom Val Dice: 0.5583 (LR: 1.88e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5583)
+Epoch [017/100] | Loss: 0.4294
+Epoch [018/100] | Loss: 0.4267 | 0.5mm Zoom Val Dice: 0.5816 (LR: 1.85e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5816)
+Epoch [019/100] | Loss: 0.4236
+Epoch [020/100] | Loss: 0.4238 | 0.5mm Zoom Val Dice: 0.5636 (LR: 1.81e-04)
+Epoch [021/100] | Loss: 0.4218
+Epoch [022/100] | Loss: 0.4200 | 0.5mm Zoom Val Dice: 0.5973 (LR: 1.77e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.5973)
+Epoch [023/100] | Loss: 0.4171
+Epoch [024/100] | Loss: 0.4138 | 0.5mm Zoom Val Dice: 0.5794 (LR: 1.73e-04)
+Epoch [025/100] | Loss: 0.4150
+Epoch [026/100] | Loss: 0.4096 | 0.5mm Zoom Val Dice: 0.5729 (LR: 1.69e-04)
+Epoch [027/100] | Loss: 0.4108
+Epoch [028/100] | Loss: 0.4096 | 0.5mm Zoom Val Dice: 0.5896 (LR: 1.64e-04)
+Epoch [029/100] | Loss: 0.4076
+Epoch [030/100] | Loss: 0.4064 | 0.5mm Zoom Val Dice: 0.5898 (LR: 1.59e-04)
+Epoch [031/100] | Loss: 0.4040
+Epoch [032/100] | Loss: 0.4030 | 0.5mm Zoom Val Dice: 0.5812 (LR: 1.54e-04)
+Epoch [033/100] | Loss: 0.4038
+Epoch [034/100] | Loss: 0.3986 | 0.5mm Zoom Val Dice: 0.5956 (LR: 1.48e-04)
+Epoch [035/100] | Loss: 0.3951
+Epoch [036/100] | Loss: 0.3988 | 0.5mm Zoom Val Dice: 0.6035 (LR: 1.43e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.6035)
+Epoch [037/100] | Loss: 0.3952
+Epoch [038/100] | Loss: 0.3951 | 0.5mm Zoom Val Dice: 0.5802 (LR: 1.37e-04)
+Epoch [039/100] | Loss: 0.3913
+Epoch [040/100] | Loss: 0.3900 | 0.5mm Zoom Val Dice: 0.5657 (LR: 1.31e-04)
+Epoch [041/100] | Loss: 0.3889
+Epoch [042/100] | Loss: 0.3892 | 0.5mm Zoom Val Dice: 0.5713 (LR: 1.25e-04)
+Epoch [043/100] | Loss: 0.3892
+Epoch [044/100] | Loss: 0.3851 | 0.5mm Zoom Val Dice: 0.6081 (LR: 1.19e-04)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.6081)
+Epoch [045/100] | Loss: 0.3855
+Epoch [046/100] | Loss: 0.3826 | 0.5mm Zoom Val Dice: 0.5686 (LR: 1.13e-04)
+Epoch [047/100] | Loss: 0.3823
+Epoch [048/100] | Loss: 0.3826 | 0.5mm Zoom Val Dice: 0.5816 (LR: 1.07e-04)
+Epoch [049/100] | Loss: 0.3796
+Epoch [050/100] | Loss: 0.3769 | 0.5mm Zoom Val Dice: 0.6027 (LR: 1.00e-04)
+Epoch [051/100] | Loss: 0.3763
+Epoch [052/100] | Loss: 0.3767 | 0.5mm Zoom Val Dice: 0.6113 (LR: 9.43e-05)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.6113)
+Epoch [053/100] | Loss: 0.3733
+Epoch [054/100] | Loss: 0.3718 | 0.5mm Zoom Val Dice: 0.6023 (LR: 8.80e-05)
+Epoch [055/100] | Loss: 0.3739
+Epoch [056/100] | Loss: 0.3712 | 0.5mm Zoom Val Dice: 0.5909 (LR: 8.19e-05)
+Epoch [057/100] | Loss: 0.3705
+Epoch [058/100] | Loss: 0.3688 | 0.5mm Zoom Val Dice: 0.5982 (LR: 7.58e-05)
+Epoch [059/100] | Loss: 0.3666
+Epoch [060/100] | Loss: 0.3653 | 0.5mm Zoom Val Dice: 0.5969 (LR: 6.98e-05)
+Epoch [061/100] | Loss: 0.3646
+Epoch [062/100] | Loss: 0.3623 | 0.5mm Zoom Val Dice: 0.5919 (LR: 6.39e-05)
+Epoch [063/100] | Loss: 0.3611
+Epoch [064/100] | Loss: 0.3615 | 0.5mm Zoom Val Dice: 0.5941 (LR: 5.81e-05)
+Epoch [065/100] | Loss: 0.3602
+Epoch [066/100] | Loss: 0.3584 | 0.5mm Zoom Val Dice: 0.6055 (LR: 5.26e-05)
+Epoch [067/100] | Loss: 0.3569
+Epoch [068/100] | Loss: 0.3577 | 0.5mm Zoom Val Dice: 0.5905 (LR: 4.72e-05)
+Epoch [069/100] | Loss: 0.3549
+Epoch [070/100] | Loss: 0.3533 | 0.5mm Zoom Val Dice: 0.5948 (LR: 4.20e-05)
+Epoch [071/100] | Loss: 0.3515
+Epoch [072/100] | Loss: 0.3517 | 0.5mm Zoom Val Dice: 0.6048 (LR: 3.71e-05)
+Epoch [073/100] | Loss: 0.3503
+Epoch [074/100] | Loss: 0.3495 | 0.5mm Zoom Val Dice: 0.6225 (LR: 3.24e-05)
+  >>> Best 0.5mm Zoom Checkpoint Saved: best_zoom_05mm.pth (Dice: 0.6225)
+Epoch [075/100] | Loss: 0.3482
+Epoch [076/100] | Loss: 0.3472 | 0.5mm Zoom Val Dice: 0.6095 (LR: 2.80e-05)
+Epoch [077/100] | Loss: 0.3460
+Epoch [078/100] | Loss: 0.3458 | 0.5mm Zoom Val Dice: 0.5926 (LR: 2.38e-05)
+Epoch [079/100] | Loss: 0.3448
+Epoch [080/100] | Loss: 0.3450 | 0.5mm Zoom Val Dice: 0.6027 (LR: 2.00e-05)
+Epoch [081/100] | Loss: 0.3429
+Epoch [082/100] | Loss: 0.3433 | 0.5mm Zoom Val Dice: 0.6056 (LR: 1.65e-05)
+Epoch [083/100] | Loss: 0.3431
+Epoch [084/100] | Loss: 0.3408 | 0.5mm Zoom Val Dice: 0.6037 (LR: 1.33e-05)
+Epoch [085/100] | Loss: 0.3415
+Epoch [086/100] | Loss: 0.3414 | 0.5mm Zoom Val Dice: 0.5917 (LR: 1.05e-05)
+Epoch [087/100] | Loss: 0.3398
+Epoch [088/100] | Loss: 0.3401 | 0.5mm Zoom Val Dice: 0.6015 (LR: 7.99e-06)
+Epoch [089/100] | Loss: 0.3384
+Epoch [090/100] | Loss: 0.3385 | 0.5mm Zoom Val Dice: 0.6003 (LR: 5.87e-06)
+Epoch [091/100] | Loss: 0.3374
+Epoch [092/100] | Loss: 0.3383 | 0.5mm Zoom Val Dice: 0.6005 (LR: 4.13e-06)
+Epoch [093/100] | Loss: 0.3383
+Epoch [094/100] | Loss: 0.3372 | 0.5mm Zoom Val Dice: 0.6035 (LR: 2.76e-06)
+Epoch [095/100] | Loss: 0.3380
+Epoch [096/100] | Loss: 0.3385 | 0.5mm Zoom Val Dice: 0.6038 (LR: 1.78e-06)
+Epoch [097/100] | Loss: 0.3381
+Epoch [098/100] | Loss: 0.3374 | 0.5mm Zoom Val Dice: 0.6017 (LR: 1.20e-06)
+Epoch [099/100] | Loss: 0.3370
+Epoch [100/100] | Loss: 0.3363 | 0.5mm Zoom Val Dice: 0.6009 (LR: 1.00e-06)
+
+0.5mm Zoom Training Complete. Peak Patch Dice: 0.6225

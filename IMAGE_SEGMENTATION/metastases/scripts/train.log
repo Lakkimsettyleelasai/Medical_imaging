@@ -1,0 +1,120 @@
+nohup: ignoring input
+/usr/local/pythonEnv/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (7.1.0)/charset_normalizer (3.4.2) doesn't match a supported version!
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793971755.319784 2393216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793971755.397817 2393216 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793971757.066198 2393216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Partition: 85 Train | 20 Validation
+/home/23bq1a4293/Personal/project/IMAGE_SEGMENTATION/metastases/scripts/train.py:263: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(ckpt_path, map_location=device)
+Resuming from verified checkpoint: best_segresmamba.pth (Epoch 48, Best Val Dice: 0.6270)
+Starting Robust SegResMamba training on cuda (NVIDIA L40S)...
+Epoch [049/150] | Loss: 0.6769
+Epoch [050/150] | Loss: nan | Val Dice: 0.5338 (LR: 1.50e-04)
+Epoch [051/150] | Loss: nan
+Epoch [052/150] | Loss: 0.6306 | Val Dice: 0.6056 (LR: 1.50e-04)
+Epoch [053/150] | Loss: 0.6472
+Epoch [054/150] | Loss: 0.6329 | Val Dice: 0.6269 (LR: 1.49e-04)
+Epoch [055/150] | Loss: 0.6447
+Epoch [056/150] | Loss: 0.6527 | Val Dice: 0.6184 (LR: 1.49e-04)
+Epoch [057/150] | Loss: 0.6397
+Epoch [058/150] | Loss: 0.6156 | Val Dice: 0.5472 (LR: 1.48e-04)
+Epoch [059/150] | Loss: 0.6154
+Epoch [060/150] | Loss: 0.5869 | Val Dice: 0.6210 (LR: 1.48e-04)
+Epoch [061/150] | Loss: 0.5915
+Epoch [062/150] | Loss: 0.6452 | Val Dice: 0.5874 (LR: 1.47e-04)
+Epoch [063/150] | Loss: 0.6228
+Epoch [064/150] | Loss: 0.6138 | Val Dice: 0.5949 (LR: 1.46e-04)
+Epoch [065/150] | Loss: 0.5905
+Epoch [066/150] | Loss: 0.5826 | Val Dice: 0.6136 (LR: 1.45e-04)
+Epoch [067/150] | Loss: 0.6099
+Epoch [068/150] | Loss: 0.6041 | Val Dice: 0.6122 (LR: 1.44e-04)
+Epoch [069/150] | Loss: 0.6022
+Epoch [070/150] | Loss: 0.6307 | Val Dice: 0.5784 (LR: 1.42e-04)
+Epoch [071/150] | Loss: 0.5857
+Epoch [072/150] | Loss: 0.5866 | Val Dice: 0.6079 (LR: 1.41e-04)
+Epoch [073/150] | Loss: 0.5618
+Epoch [074/150] | Loss: 0.6085 | Val Dice: 0.5865 (LR: 1.39e-04)
+Epoch [075/150] | Loss: 0.5679
+Epoch [076/150] | Loss: 0.5498 | Val Dice: 0.6244 (LR: 1.38e-04)
+Epoch [077/150] | Loss: 0.5645
+Epoch [078/150] | Loss: 0.5440 | Val Dice: 0.6634 (LR: 1.36e-04)
+  >>> Best Checkpoint Saved: best_segresmamba.pth (Val Dice: 0.6634)
+Epoch [079/150] | Loss: 0.5665
+Epoch [080/150] | Loss: 0.5433 | Val Dice: 0.5976 (LR: 1.34e-04)
+Epoch [081/150] | Loss: 0.5785
+Epoch [082/150] | Loss: 0.5847 | Val Dice: 0.6194 (LR: 1.32e-04)
+Epoch [083/150] | Loss: 0.5768
+Epoch [084/150] | Loss: 0.5872 | Val Dice: 0.6689 (LR: 1.30e-04)
+  >>> Best Checkpoint Saved: best_segresmamba.pth (Val Dice: 0.6689)
+Epoch [085/150] | Loss: 0.5730
+Epoch [086/150] | Loss: 0.5602 | Val Dice: 0.6600 (LR: 1.28e-04)
+Epoch [087/150] | Loss: 0.5628
+Epoch [088/150] | Loss: 0.5439 | Val Dice: 0.6485 (LR: 1.25e-04)
+Epoch [089/150] | Loss: 0.5773
+Epoch [090/150] | Loss: 0.5702 | Val Dice: 0.6146 (LR: 1.23e-04)
+Epoch [091/150] | Loss: 0.5788
+Epoch [092/150] | Loss: 0.5496 | Val Dice: 0.6502 (LR: 1.21e-04)
+Epoch [093/150] | Loss: 0.5528
+Epoch [094/150] | Loss: 0.5639 | Val Dice: 0.6244 (LR: 1.18e-04)
+Epoch [095/150] | Loss: 0.5722
+Epoch [096/150] | Loss: 0.5346 | Val Dice: 0.6570 (LR: 1.15e-04)
+Epoch [097/150] | Loss: 0.5690
+Epoch [098/150] | Loss: 0.5650 | Val Dice: 0.6218 (LR: 1.13e-04)
+Epoch [099/150] | Loss: 0.5560
+Epoch [100/150] | Loss: 0.5679 | Val Dice: 0.6427 (LR: 1.10e-04)
+Epoch [101/150] | Loss: 0.5492
+Epoch [102/150] | Loss: 0.5412 | Val Dice: 0.6190 (LR: 1.07e-04)
+Epoch [103/150] | Loss: 0.5485
+Epoch [104/150] | Loss: 0.5392 | Val Dice: 0.6393 (LR: 1.04e-04)
+Epoch [105/150] | Loss: 0.5674
+Epoch [106/150] | Loss: 0.5541 | Val Dice: 0.6609 (LR: 1.01e-04)
+Epoch [107/150] | Loss: 0.5286
+Epoch [108/150] | Loss: 0.5131 | Val Dice: 0.6575 (LR: 9.85e-05)
+Epoch [109/150] | Loss: 0.5180
+Epoch [110/150] | Loss: 0.5266 | Val Dice: 0.6519 (LR: 9.55e-05)
+Epoch [111/150] | Loss: 0.5019
+Epoch [112/150] | Loss: 0.5318 | Val Dice: 0.6626 (LR: 9.25e-05)
+Epoch [113/150] | Loss: 0.5256
+Epoch [114/150] | Loss: 0.5479 | Val Dice: 0.6533 (LR: 8.95e-05)
+Epoch [115/150] | Loss: 0.5131
+Epoch [116/150] | Loss: 0.5167 | Val Dice: 0.6624 (LR: 8.64e-05)
+Epoch [117/150] | Loss: 0.5052
+Epoch [118/150] | Loss: 0.5186 | Val Dice: 0.6600 (LR: 8.33e-05)
+Epoch [119/150] | Loss: 0.5583
+Epoch [120/150] | Loss: 0.4997 | Val Dice: 0.6562 (LR: 8.02e-05)
+Epoch [121/150] | Loss: 0.5210
+Epoch [122/150] | Loss: 0.5237 | Val Dice: 0.6442 (LR: 7.71e-05)
+Epoch [123/150] | Loss: 0.5351
+Epoch [124/150] | Loss: 0.5088 | Val Dice: 0.6621 (LR: 7.39e-05)
+Epoch [125/150] | Loss: 0.5309
+Epoch [126/150] | Loss: 0.5445 | Val Dice: 0.6559 (LR: 7.08e-05)
+Epoch [127/150] | Loss: 0.5297
+Epoch [128/150] | Loss: 0.5009 | Val Dice: 0.6510 (LR: 6.77e-05)
+Epoch [129/150] | Loss: 0.4830
+Epoch [130/150] | Loss: 0.4997 | Val Dice: 0.6458 (LR: 6.46e-05)
+Epoch [131/150] | Loss: 0.5089
+Epoch [132/150] | Loss: 0.5039 | Val Dice: 0.6506 (LR: 6.15e-05)
+Epoch [133/150] | Loss: 0.5088
+Epoch [134/150] | Loss: 0.5159 | Val Dice: 0.6504 (LR: 5.85e-05)
+Epoch [135/150] | Loss: 0.5151
+Epoch [136/150] | Loss: 0.5134 | Val Dice: 0.6536 (LR: 5.55e-05)
+Epoch [137/150] | Loss: 0.5036
+Epoch [138/150] | Loss: 0.5241 | Val Dice: 0.6557 (LR: 5.25e-05)
+Epoch [139/150] | Loss: 0.5006
+Epoch [140/150] | Loss: 0.4783 | Val Dice: 0.6424 (LR: 4.95e-05)
+Epoch [141/150] | Loss: 0.5021
+Epoch [142/150] | Loss: 0.5139 | Val Dice: 0.6442 (LR: 4.66e-05)
+Epoch [143/150] | Loss: 0.4981
+Epoch [144/150] | Loss: 0.4726 | Val Dice: 0.6369 (LR: 4.38e-05)
+Epoch [145/150] | Loss: 0.5123
+Epoch [146/150] | Loss: 0.4954 | Val Dice: 0.6591 (LR: 4.10e-05)
+Epoch [147/150] | Loss: 0.4922
+Epoch [148/150] | Loss: 0.4858 | Val Dice: 0.6612 (LR: 3.82e-05)
+Epoch [149/150] | Loss: 0.4821
+Epoch [150/150] | Loss: 0.4991 | Val Dice: 0.6591 (LR: 3.56e-05)
+
+Training Complete. Peak Validation Dice: 0.6689
