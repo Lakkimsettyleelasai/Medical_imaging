@@ -8,4 +8,4 @@ __pycache__/
 Symptoms/
 VLM/
 *.pth
-patient_volume.mp4
+patient_volume.mp4*.tar.gz
