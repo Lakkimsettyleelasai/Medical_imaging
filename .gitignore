@@ -17,3 +17,6 @@ radiomic_npz_1mm/
 __pycache__/
 .ipynb_checkpoints/
 web/py_pkgs/
+
+VLM/
+Symptoms/
