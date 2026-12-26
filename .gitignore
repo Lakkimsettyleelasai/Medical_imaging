@@ -1,11 +1,19 @@
-BT/
-Classification_Data/
-models/
-nnunet/
-Patients/
-seg_data/
-__pycache__/
-Symptoms/
-VLM/
+# Heavy data & model binaries
 *.pth
-patient_volume.mp4*.tar.gz
+*.pt
+*.pkl
+*.nii
+*.nii.gz
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.h5
+seg_data/
+radiomic_npz_1mm/
+
+# Logs & caches
+*.log
+__pycache__/
+.ipynb_checkpoints/
+web/py_pkgs/

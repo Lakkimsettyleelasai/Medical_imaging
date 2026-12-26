@@ -1,3 +1,5 @@
+'''
+#benckmark inference time for 4-fold TTA with overlap=0.5 on meningioma patients
 import os
 import glob
 import time
@@ -112,4 +114,85 @@ def print_summary(title, sub_df):
 
 print_summary("OVERALL ALL PATIENTS", df)
 print_summary("UNSEEN 300 PATIENTS", df[df["split"] == "unseen_300"])
-print(f"\nSaved per-patient results to {output_csv} | Total time: {time.perf_counter() - t_start:.1f}s")
+print(f"\nSaved per-patient results to {output_csv} | Total time: {time.perf_counter() - t_start:.1f}s")'''
+import os
+import glob
+import time
+import nibabel as nib
+import numpy as np
+import torch
+from tqdm import tqdm
+from monai.networks.nets import SegResNet
+from monai.inferers import sliding_window_inference
+from monai.metrics import DiceMetric
+from monai.transforms import AsDiscrete
+
+# ================= CONFIG =================
+DATASET_ROOT = "/home/23bq1a4293/Personal/project/seg_data/meningioma/BraTS-MEN-Train"
+CHECKPOINT   = "/home/23bq1a4293/Personal/project/models/Segmentation/men/best_model_smoothed_4class.pth"
+
+PATCH_SIZE  = (192, 192, 128)
+NUM_CLASSES = 4
+DEVICE      = torch.device("cuda:1" if torch.cuda.is_available() else "cpu")
+
+model = SegResNet(
+    spatial_dims=3, in_channels=4, out_channels=NUM_CLASSES, init_filters=32
+).to(DEVICE)
+model.load_state_dict(torch.load(CHECKPOINT, map_location=DEVICE, weights_only=True))
+model.eval()
+
+def load_case(pid):
+    case_path = os.path.join(DATASET_ROOT, pid)
+    vols = []
+    for m in ["t1c", "t1n", "t2f", "t2w"]:
+        arr = nib.load(os.path.join(case_path, f"{pid}-{m}.nii.gz")).get_fdata(dtype=np.float32)
+        vols.append(np.clip(arr, 0, 3000) / 3000.0)
+    lbl = nib.load(os.path.join(case_path, f"{pid}-seg.nii.gz")).get_fdata(dtype=np.float32).astype(np.uint8)
+    return np.stack(vols, axis=0), lbl
+
+def predict_4fold_tta(img_t):
+    probs = 0
+    for dims in [None, [2], [3], [4]]:
+        x = torch.flip(img_t, dims=dims) if dims else img_t
+        out = sliding_window_inference(x, roi_size=PATCH_SIZE, sw_batch_size=1, predictor=model, overlap=0.5)
+        p = torch.softmax(out, dim=1)
+        if dims:
+            p = torch.flip(p, dims=dims)
+        probs += p
+    return probs / 4.0
+
+post_pred  = AsDiscrete(argmax=False, to_onehot=NUM_CLASSES)
+post_label = AsDiscrete(to_onehot=NUM_CLASSES)
+dm = DiceMetric(include_background=False, reduction="none")
+
+all_patients = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(DATASET_ROOT, "BraTS-MEN-*")))]
+unseen_pids = all_patients[-300:]
+
+nc_s, ed_s, et_s = [], [], []
+t0 = time.perf_counter()
+
+with torch.no_grad():
+    for pid in tqdm(unseen_pids, desc="4-Fold TTA (Unseen 300)"):
+        img_np, gt_np = load_case(pid)
+        img_t = torch.from_numpy(img_np).float().unsqueeze(0).to(DEVICE)
+        with torch.amp.autocast("cuda"):
+            prob = predict_4fold_tta(img_t)
+        pred_np = torch.argmax(prob, dim=1)[0].cpu().numpy().astype(np.uint8)
+
+        p = post_pred(torch.from_numpy(pred_np).unsqueeze(0))
+        g = post_label(torch.from_numpy(gt_np).unsqueeze(0).long())
+        dm([p], [g])
+        d = [1.0 if np.isnan(v) else float(v) for v in dm.aggregate()[0].tolist()]
+        dm.reset()
+        nc_s.append(d[0]); ed_s.append(d[1]); et_s.append(d[2])
+
+nc_m, ed_m, et_m = np.mean(nc_s), np.mean(ed_s), np.mean(et_s)
+print("\n" + "=" * 60)
+print(f"UNSEEN 300 PATIENTS — 4-FOLD TTA + OVERLAP 0.5")
+print("=" * 60)
+print(f"Necrotic Core (NC):   {nc_m:.4f}")
+print(f"Edema (ED):           {ed_m:.4f}")
+print(f"Enhancing Tumor (ET): {et_m:.4f}")
+print(f"Mean Dice:            {np.mean([nc_m, ed_m, et_m]):.4f}")
+print(f"Time / Patient:       {(time.perf_counter() - t0) / len(unseen_pids):.2f}s")
+print("=" * 60)
